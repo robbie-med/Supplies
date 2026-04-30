@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Medical Supply Request Catalog</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Medical mission supply inventory</p>
+      <h1>Request Medical Supplies</h1>
+      <p class="subhead">Select needed items, then send a request by email or text. Item location is included automatically.</p>
+    </div>
+    <div class="hero-card">
+      <span id="itemCount">0</span>
+      <small>items selected</small>
+    </div>
+  </header>
+
+  <main>
+    <section class="toolbar" aria-label="Search and filters">
+      <label class="search-label">
+        <span>Search inventory</span>
+        <input id="searchInput" type="search" placeholder="Search item, size, reference, location...">
+      </label>
+      <label class="filter-label">
+        <span>Category</span>
+        <select id="categoryFilter">
+          <option value="All">All categories</option>
+        </select>
+      </label>
+      <button id="clearSelection" class="ghost-button" type="button">Clear selected</button>
+    </section>
+
+    <section class="actions" aria-label="Request actions">
+      <div>
+        <h2>Selected request</h2>
+        <p id="selectionSummary">No items selected.</p>
+      </div>
+      <div class="button-row">
+        <a id="emailButton" class="action-button disabled" href="#" aria-disabled="true">Email request</a>
+        <a id="smsButton" class="action-button secondary disabled" href="#" aria-disabled="true">Text request</a>
+        <button id="copyButton" class="action-button neutral" type="button">Copy request</button>
+      </div>
+    </section>
+
+    <section id="catalog" class="catalog" aria-live="polite"></section>
+  </main>
+
+  <footer>
+    <p>Inventory includes expired and non-expired supplies. Verify suitability before use or transfer.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
