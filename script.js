@@ -32,7 +32,7 @@ const INVENTORY = [
     "name": "3M Scotchcast Quick Step Splint",
     "details": "3 in × 15 ft (7.6 cm × 4.5 m); fiberglass splinting material; Ref 740030; expiration not verified",
     "quantity": "1 box",
-    "location:" "Garage Inventory, Splinting Materials"
+    "location": "Garage Inventory, Splinting Materials"
   },
   {
     "category": "Syringes / Caps",
