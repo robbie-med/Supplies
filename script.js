@@ -28,6 +28,13 @@ const INVENTORY = [
     "location": "Box 2, Gloves"
   },
   {
+    "category": "Splinting Materials",
+    "name": "3M Scotchcast Quick Step Splint",
+    "details": "3 in × 15 ft (7.6 cm × 4.5 m); fiberglass splinting material; Ref 740030; expiration not verified",
+    "quantity": "1 box",
+    "location:" "Garage Inventory, Splinting Materials"
+  },
+  {
     "category": "Syringes / Caps",
     "name": "PoziFlush 0.9% sodium chloride flush syringes",
     "details": "10 mL; ref 306553; exp 30APR2023",
